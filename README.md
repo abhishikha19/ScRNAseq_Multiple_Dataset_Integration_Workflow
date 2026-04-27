@@ -1,6 +1,6 @@
-# 🧬 Single-Cell RNA-seq Integration & Batch Correction (Seurat)
+# Single-Cell RNA-seq Integration & Batch Correction (Seurat)
 
-## 📌 Overview
+## Overview
 This project implements a complete single-cell RNA-seq (scRNA-seq) integration workflow using the Seurat (R) package to:
 
 - Integrate multiple datasets across patients/samples  
