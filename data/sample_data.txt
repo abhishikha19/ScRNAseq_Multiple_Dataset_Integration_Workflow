@@ -1,0 +1,21 @@
+--------------------------
+# sample  Dataset download 
+---------------------------
+- **Source:** NCBI GEO  
+- **Accession:** GSE180665   
+- **Samples:**
+  - Tumor  
+  - Background liver  
+  - Patient-derived xenografts (PDX)  
+
+--------------------
+downloaded files list
+----------------------
+GSM5467406_HB17_background_filtered_feature_bc_matrix.tar.gz
+GSM5467407_HB17_tumor_filtered_feature_bc_matrix.tar.gz
+GSM5467408_HB17_PDX_filtered_feature_bc_matrix.tar.gz
+GSM5467409_HB30_tumor_filtered_feature_bc_matrix.tar.gz
+GSM5467410_HB30_PDX_filtered_feature_bc_matrix.tar.gz
+GSM5467411_HB53_background_filtered_feature_bc_matrix.tar.gz
+GSM5467412_HB53_tumor_filtered_feature_bc_matrix.tar.gz
+
