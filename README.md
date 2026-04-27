@@ -10,9 +10,7 @@ This project implements a complete single-cell RNA-seq (scRNA-seq) integration w
 
 The analysis is based on hepatoblastoma scRNA-seq data (NCBI GEO: GSE180665).
 
----
-
-## 🎯 Objectives
+## Objectives
 
 - Identify distinct cell populations in tumor samples  
 - Understand gene expression patterns  
@@ -20,9 +18,7 @@ The analysis is based on hepatoblastoma scRNA-seq data (NCBI GEO: GSE180665).
 - Integrate multi-sample datasets  
 - Correct batch effects across patients  
 
----
-
-## 🚀 Key Features
+## Key Features
 
 - Multi-sample scRNA-seq integration  
 - Batch correction using Seurat anchors (CCA)  
@@ -30,19 +26,7 @@ The analysis is based on hepatoblastoma scRNA-seq data (NCBI GEO: GSE180665).
 - Visualization before vs after integration  
 - Fully reproducible workflow  
 
----
-
-## 📁 Project Structure
-
-.
-├── SS.R
-├── data/
-├── results/
-└── README.md
-
----
-
-## 🛠️ Requirements
+## R Package Requirements
 
 ```r
 install.packages("Seurat")
@@ -51,43 +35,36 @@ install.packages("ggplot2")
 install.packages("gridExtra")
 ```
 
----
-
-## ▶️ How to Run
+## How to Run
 
 ```r
-source("SS.R")
+source("scRNA-seq_horizontal_integration.R")
 ```
 
----
+## Workflow Steps
 
-## 🔬 Workflow Steps
+Step 1. Data Loading  
+Step 2. Data Merging  
+Step 3. Metadata Processing  
+Step 4. Quality Control  
+Step 5. Preprocessing  
+Step 6. Visualization  
+Step 7. Integration  
+Step 8. Post-Integration Analysis  
 
-1. Data Loading  
-2. Data Merging  
-3. Metadata Processing  
-4. Quality Control  
-5. Preprocessing  
-6. Visualization  
-7. Integration  
-8. Post-Integration Analysis  
 
----
-
-## 📈 Output
+## Output
 
 - UMAP plots  
 - Cluster visualization  
 - Batch correction results  
 
----
 
-## 👩‍💻 Author
+## Author
 
-Abhishikha Sharma  
+Dr. Abhishikha Sharma  
 
----
 
-## 📜 License
+## License
 
 MIT License
